@@ -1,0 +1,199 @@
+/* ==========================================
+   FIN AURA – MIDNIGHT LAVENDER DESIGN SYSTEM
+   Theme: Navy Blue + Lavender
+   ========================================== */
+
+:root {
+
+  /* PRIMARY COLORS */
+  --primary: #0E1B33;
+  --primary-dark: #071226;
+  --primary-light: #1D3355;
+
+  /* SECONDARY COLORS */
+  --secondary: #152A4A;
+  --secondary-light: #27456E;
+
+  /* ACCENT COLORS */
+  --accent: #6D5BD0;
+  --accent-dark: #5544AE;
+  --accent-light: #9A88EC;
+
+  /* LAVENDER PALETTE */
+  --lavender: #C9BEF0;
+  --lavender-light: #E2DAF8;
+  --lavender-pale: #F0ECFC;
+  --lavender-soft: #F8F6FE;
+
+  /* BLUE PALETTE */
+  --sky-blue: #A9CFEF;
+  --royal-blue: #3E6FB5;
+  --soft-blue: #EAF3FD;
+
+  /* BACKGROUND COLORS */
+  --bg-primary: #F7F8FD;
+  --bg-secondary: #EFF2FA;
+  --bg-card: #FFFFFF;
+  --bg-sidebar: #0C1930;
+  --bg-overlay: rgba(7, 18, 38, 0.62);
+
+  /* TEXT COLORS */
+  --text-primary: #14233C;
+  --text-secondary: #667593;
+  --text-muted: #67758E;
+  --text-white: #FFFFFF;
+  --text-accent: #6D5BD0;
+
+  /* FINANCIAL STATUS COLORS */
+  --success: #167A5C;
+  --success-light: #E1F5ED;
+
+  --danger: #B0443E;
+  --danger-light: #FCEAE7;
+
+  --warning: #8F6416;
+  --warning-light: #FFF4DC;
+
+  --info: #30669F;
+  --info-light: #E8F2FD;
+
+  /* GRADIENTS */
+  --gradient-primary: linear-gradient(
+    135deg,
+    #0E1B33,
+    #1D3355
+  );
+
+  --gradient-lavender: linear-gradient(
+    135deg,
+    #6D5BD0,
+    #C9BEF0
+  );
+
+  --gradient-background: linear-gradient(
+    135deg,
+    #F7F8FD,
+    #EDE8FA
+  );
+
+  --gradient-balance: linear-gradient(
+    135deg,
+    #0B1730,
+    #27456E,
+    #5544AE
+  );
+
+  /* BORDER COLORS */
+  --border-primary: #E2E7F2;
+  --border-secondary: #D9CEF3;
+  --border-focus: #9A88EC;
+
+  /* BORDER RADIUS */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-2xl: 28px;
+  --radius-full: 999px;
+
+  /* SHADOWS */
+  --shadow-sm: 0 2px 10px rgba(14, 27, 51, 0.05);
+
+  --shadow-md: 0 8px 22px rgba(14, 27, 51, 0.08);
+
+  --shadow-lg: 0 16px 40px rgba(14, 27, 51, 0.12);
+
+  --shadow-lavender: 0 8px 24px rgba(109, 91, 208, 0.20);
+
+  /* SPACING */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* TRANSITIONS */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-smooth: 350ms ease;
+
+  /* SIDEBAR */
+  --sidebar-width: 250px;
+  --sidebar-bg: #0C1930;
+  --sidebar-active: #5544AE;
+  --sidebar-hover: #1D3355;
+
+  /* BUTTONS */
+  --button-primary: #6D5BD0;
+  --button-primary-hover: #5544AE;
+  --button-secondary: #F0ECFC;
+
+  /* CHART COLORS */
+  --chart-income: #3E6FB5;
+  --chart-expense: #C9BEF0;
+  --chart-savings: #6D5BD0;
+  --chart-food: #7C69DE;
+  --chart-shopping: #C9BEF0;
+  --chart-travel: #3E6FB5;
+  --chart-other: #A9CFEF;
+
+  /* Z-INDEX */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal: 500;
+  --z-toast: 600;
+}
+
+
+/* ==========================================
+   DARK MODE TOKENS
+   ========================================== */
+
+[data-theme="dark"] {
+
+  --bg-primary: #081326;
+  --bg-secondary: #0F1D35;
+  --bg-card: #14243E;
+  --bg-sidebar: #060F20;
+
+  --text-primary: #F4F6FF;
+  --text-secondary: #B6C2D8;
+  --text-muted: #8593AD;
+  --text-white: #FFFFFF;
+  --text-accent: #B9A7E8;
+
+  --border-primary: #263852;
+  --border-secondary: #4A3E73;
+  --border-focus: #B9A7E8;
+
+  --lavender-pale: #2A2346;
+  --lavender-soft: #2A2346;
+  --soft-blue: #1B2E48;
+  --button-secondary: #2A2346;
+
+  --success: #5FD3AE;
+  --success-light: #173B33;
+  --danger: #F29891;
+  --danger-light: #402522;
+  --warning: #F0C36B;
+  --warning-light: #3D3018;
+  --info: #8DBBEF;
+  --info-light: #1B3050;
+
+  --chart-income: #7FA9E0;
+  --chart-expense: #D3C6F5;
+  --chart-savings: #A692F0;
+  --chart-food: #A795F0;
+  --chart-shopping: #D3C6F5;
+  --chart-travel: #7FA9E0;
+  --chart-other: #A9CFEF;
+
+  --shadow-md: 0 8px 22px rgba(0, 0, 0, 0.24);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.34);
+}
